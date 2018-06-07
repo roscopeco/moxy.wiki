@@ -45,21 +45,46 @@ The project POM is all set up for deploying releases. It's currently done manual
 The profile used for release is called, predictably enough, `release`. 
 
 To deploy a release, the process is:
+* Be on master:
+
+    `# git checkout master`
+
+* Merge new features:
+
+    `# git merge --no-ff feature/<whatever>...`
 
 * Test, test, test.
 * Version roll in pom:
+
     `# mvn versions:set -DnewVersion=0.XX"`
+
 * Test again:
+
     `# mvn clean test`
-* Git commit and tag:
+
+* Git commit, tag and push:
+
     `# git commit -a -m "Version roll release 0.XX"`
+
+    `# git push origin master`
+
     `# git tag -a v0.XX`
+
+    `# git push origin v0.XX`
+
 * Deploy:
+
     `# mvn clean deploy -P release`
+
 * Version roll in pom:
+
     `# mvn versions:set -DnewVersion=0.XX+1-SNAPSHOT"`
-* Git commit and tag:
+
+* Git commit and push:
+
     `# git commit -a -m "Version roll 0.XX+1-SNAPSHOT for development"`
+
+    `# git push origin master`
 
 To deploy the current SNAPSHOT, simply `mvn clean deploy` after all testing etc. This will deploy to Sonatype's snapshot repository at https://oss.sonatype.org/content/repositories/snapshots . We may eventually switch to doing this automatically for a nightly build or something.
 
