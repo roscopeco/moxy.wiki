@@ -55,7 +55,7 @@ To deploy a release, the process is:
 
 * Merge feature branch(es) as planned for release
 
-    `# git merge --no-ff feature/<whatever> origin/develop
+    `# git merge --no-ff feature/<whatever> origin/develop`
 
 * Test, test, test
 
