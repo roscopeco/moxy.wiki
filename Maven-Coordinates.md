@@ -43,3 +43,5 @@ Add the following to your POM:
 ```
 
 Snapshots can also be used with other build systems - consult your documentation for details of how to add the snapshot repository.
+
+Naturally these snapshots will always build and pass the Moxy test suite, but they'll often contain new, experimental features which may only be lightly tested and are subject to change (and even removal) between releases.
