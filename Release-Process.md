@@ -85,6 +85,8 @@ To deploy a release, the process is:
 
     `# mvn clean test`
 
+* Update `README.md` and `CHANGELOG.md` with new release version.
+
 * Git commit, tag and push:
 
     `# git commit -a -m "Version roll release 0.XX"`
@@ -99,6 +101,11 @@ To deploy a release, the process is:
 
     `# mvn clean deploy -P release`
 
+* Checkout develop and pull
+
+    `git checkout develop`
+    `git pull origin master`
+
 * Version roll in pom:
 
     `# mvn versions:set -DnewVersion=0.XX+1-SNAPSHOT"`
@@ -107,7 +114,7 @@ To deploy a release, the process is:
 
     `# git commit -a -m "Version roll 0.XX+1-SNAPSHOT for development"`
 
-    `# git push origin master`
+    `# git push origin develop`
 
 To deploy the current SNAPSHOT, simply `mvn clean deploy` on develop after all testing etc. This will deploy to Sonatype's snapshot repository at https://oss.sonatype.org/content/repositories/snapshots . We may eventually switch to doing this automatically for a nightly build or something.
 
