@@ -5,6 +5,7 @@
   - [Creating mocks](https://github.com/roscopeco/moxy/wiki/Creating-mocks)
   - [Creating spies](https://github.com/roscopeco/moxy/wiki/Creating-spies)
   - [Stubbing](https://github.com/roscopeco/moxy/wiki/Stubbing)
+  - [Actions](https://github.com/roscopeco/moxy/wiki/Actions)
   - [Verifying](https://github.com/roscopeco/moxy/wiki/Verifying)
     - [Multiple verification](https://github.com/roscopeco/moxy/wiki/Verifying#multiple-verification)
     - [Call-order verification](https://github.com/roscopeco/moxy/wiki/Verifying#call-order-verification)
@@ -14,4 +15,3 @@
     - [Primitive matchers](https://github.com/roscopeco/moxy/wiki/Argument-matchers#primitive-matchers)
     - [Standard matcher types](https://github.com/roscopeco/moxy/wiki/Standard-matcher-types)
     - [Custom matchers](https://github.com/roscopeco/moxy/wiki/Custom-matchers)
-  - [Actions](https://github.com/roscopeco/moxy/wiki/Actions)
