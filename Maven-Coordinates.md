@@ -9,7 +9,7 @@ Add this to your POM:
     <dependency>
         <groupId>com.roscopeco</groupId>
         <artifactId>moxy</artifactId>
-        <version>0.84</version>
+        <version>0.86.0</version>
     </dependency>
 </dependencies>
 ```
