@@ -15,3 +15,6 @@
     - [Primitive matchers](https://github.com/roscopeco/moxy/wiki/Argument-matchers#primitive-matchers)
     - [Standard matcher types](https://github.com/roscopeco/moxy/wiki/Standard-matcher-types)
     - [Custom matchers](https://github.com/roscopeco/moxy/wiki/Custom-matchers)
+  - [Advanced usage](https://github.com/roscopeco/moxy/wiki/Advanced-usage)
+    - [Partial mocking](https://github.com/roscopeco/moxy/wiki/Partial-mocking)
+    - [How it works](https://github.com/roscopeco/moxy/wiki/How-it-works)
