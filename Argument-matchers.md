@@ -18,7 +18,7 @@ Argument matchers work using some dark magic and a bit of luck under the hood, a
 * For a given invocation, once you pass one argument a matcher, you **must** pass the rest with matchers too (see below).
 * You **must not** use any of the argument matchers outside of a [when()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#when-com.roscopeco.moxy.api.InvocationSupplier-) or [assertMock()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#assertMock-com.roscopeco.moxy.api.InvocationRunnable-) call. Although there really isn't any reason you'd want to anyway.
 
-If you fail to heed these warnings, you'll be rewarded for your efforts with `InconsistentMatchersException` or `MatcherUsageError` (or even, occasionally, `PossibleMatcherUsageError`, which means it appears you _may_ have ignored the warnings, but it could also be that something else went wrong).
+If you fail to heed these warnings, you'll be rewarded for your efforts with [InconsistentMatchersException](https://roscopeco.github.io/moxy/com/roscopeco/moxy/matchers/InconsistentMatchersException.html) or [MatcherUsageError](https://roscopeco.github.io/moxy/com/roscopeco/moxy/matchers/MatcherUsageError.html) (or even, occasionally, [PossibleMatcherUsageError](https://roscopeco.github.io/moxy/com/roscopeco/moxy/matchers/PossibleMatcherUsageError.html), which means it appears you _may_ have ignored the warnings, but it could also be that something else went wrong).
 
 ## Passing all arguments as matchers
 
@@ -34,7 +34,7 @@ when(() -> mock.hasThreeArguments(any(), eq("exact"), eq("arguments")))
 [eq()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/matchers/Matchers.html#eq-T-) is another matcher that's custom designed for this very purpose. Using 
 it, you can pass exact arguments as matchers.
 
-##### Matcher-based assertions
+## Matcher-based assertions
 
 Matchers work exactly the same way in [assertMock()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#assertMock-com.roscopeco.moxy.api.InvocationRunnable-) as they do in [when()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#when-com.roscopeco.moxy.api.InvocationSupplier-), except instead of stubbing a return or throws value, they match invocations to
 be asserted against. So:
@@ -59,7 +59,7 @@ rather than plain
 Sadly, due to the ~~stupid~~ way Java generics and autoboxing are implemented, the
 compiler won't catch you if you forget this rule, and get you'll get an exception
 at runtime with a helpful error message telling you that it appears you may have forgotten
-to use a primitive matcher.
+to use a primitive matcher (this is where the aforementioned [PossibleMatcherUsageError](https://roscopeco.github.io/moxy/com/roscopeco/moxy/matchers/PossibleMatcherUsageError.html) usually pops up).
 
 So if you do get that exception, and you're using matchers, check carefully
 that you're using primitive matchers as appropriate. A common vector for getting this 
