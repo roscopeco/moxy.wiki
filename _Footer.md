@@ -1,0 +1,1 @@
+<sub><sup>Copyright &copy; 2018 Ross Bamford &amp; Contributors. Licenced under the [MIT License](https://github.com/roscopeco/moxy/blob/master/LICENSE).</sup></sub>
