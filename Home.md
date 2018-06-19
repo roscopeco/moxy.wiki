@@ -1,9 +1,4 @@
-Moxy is a fairly lightweight mock/spy framework for use in testing 
-Java code. Its purpose is to allow lightweight mock implementations of 
-interfaces and classes to be easily created and used within tests, 
-allowing the class under test's dependencies to be fulfilled without
-spinning up servers, talking to databases, and all that other stuff
-that slows things down and gets in the way.
+Moxy is a fairly lightweight mock/spy framework for use in testing Java code. If the concept of mocks is completely new to you, go ahead and Google around a bit. The rest of this document assumes you're at least aware of mocking, and the whys and hows of using it. If you've used other mocking frameworks (e.g. Mockito) before, you'll be off and running in no time.
 
 ```java
 @Test
@@ -18,13 +13,43 @@ public void testSomethingDependingOnEnormousService() {
 }
 ```
 
-If the concept of mocks is completely new to you, go ahead and Google
-around a bit. There's a wealth of information (as well as other mock
-frameworks) out there. The rest of this document assumes you're at
-least aware of mocking, and the whys and hows of using it.
+## How to get it
 
-## Wiki contents
+### Maven 
 
+Moxy releases are available in Maven Central. You can pull Moxy in with the following dependency in your POM (See the [README](https://github.com/roscopeco/moxy/blob/master/README.md) for the latest available version to use:
+
+```xml
+<dependency>
+	<groupId>com.roscopeco</groupId>
+	<artifactId>moxy</artifactId>
+	<version>0.86.0</version>
+</dependency>
+```
+
+Development snapshots are sometimes made available in Maven via some extra configuration. See [this wiki page](https://github.com/roscopeco/moxy/wiki/Maven-Coordinates) for more information.
+
+Note that, depending on where we are in the release cycle, it is possible for the latest snapshot to be _behind_ the current release. Check version numbers before using a snapshot.
+
+### Gradle
+
+Something like the following should have you set up:
+
+```groovy
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testCompile 'com.roscopeco:moxy:0.86.0'
+}
+```
+
+## How to use it
+
+The documentation has been migrated from the (far too long) README into this wiki - use the table of contents on the right to navigate.
+
+The Javadoc for the latest release can be found [here](https://roscopeco.github.io/moxy/overview-summary.html)
 
 ## _Another_ mock framework??
 
