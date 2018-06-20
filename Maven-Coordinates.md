@@ -7,8 +7,8 @@ Add this to your POM:
 ```xml
 <dependencies>
     <dependency>
-        <groupId>com.roscopeco</groupId>
-        <artifactId>moxy</artifactId>
+        <groupId>com.roscopeco.moxy</groupId>
+        <artifactId>moxy-core</artifactId>
         <version>0.86.0</version>
     </dependency>
 </dependencies>
@@ -35,8 +35,8 @@ Add the following to your POM:
 
 <dependencies>
     <dependency>
-        <groupId>com.roscopeco</groupId>
-        <artifactId>moxy</artifactId>
+        <groupId>com.roscopeco.moxy</groupId>
+        <artifactId>moxy-core</artifactId>
         <version>0.85-20180609.072433.1</version>
     </dependency>
 </dependencies>
