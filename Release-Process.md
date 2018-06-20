@@ -87,11 +87,15 @@ To deploy a release, the process is:
 
 * Update `README.md` and `CHANGELOG.md` with new release version.
 
-* Git commit, tag and push:
+* Git commit and push:
 
     `# git commit -a -m "Version roll release 0.XX"`
 
     `# git push origin master`
+
+* Check Travis/Sonar, fix if necessary.
+
+* Git tag/push:
 
     `# git tag -a v0.XX`
 
