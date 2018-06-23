@@ -9,7 +9,7 @@ Add this to your POM:
     <dependency>
         <groupId>com.roscopeco.moxy</groupId>
         <artifactId>moxy-core</artifactId>
-        <version>0.86.0</version>
+        <version>0.88.1</version>
     </dependency>
 </dependencies>
 ```
@@ -37,7 +37,7 @@ Add the following to your POM:
     <dependency>
         <groupId>com.roscopeco.moxy</groupId>
         <artifactId>moxy-core</artifactId>
-        <version>0.85-20180609.072433.1</version>
+        <version>0.89.0-20180623.003844-1</version>
     </dependency>
 </dependencies>
 ```
