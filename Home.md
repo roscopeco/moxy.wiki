@@ -21,9 +21,9 @@ Moxy releases are available in Maven Central. You can pull Moxy in with the foll
 
 ```xml
 <dependency>
-	<groupId>com.roscopeco</groupId>
-	<artifactId>moxy</artifactId>
-	<version>0.86.0</version>
+	<groupId>com.roscopeco.moxy</groupId>
+	<artifactId>moxy-core</artifactId>
+	<version>0.88.1</version>
 </dependency>
 ```
 
@@ -41,7 +41,7 @@ repositories {
 }
 
 dependencies {
-    testCompile 'com.roscopeco:moxy:0.86.0'
+    testCompile 'com.roscopeco.moxy:moxy-core:0.88.1'
 }
 ```
 
