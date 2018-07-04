@@ -1,4 +1,4 @@
-> **Note**: The functionality described here isn't yet released, and can only be accessed by cloning the `develop` branch and building locally. Clone the branch and run `mvn install` to install a local snapshot with these features.
+> **Side note** Mocking of static methods, constructors, finals and so on are widely considered bad practice. Moxy, however, is non-opinionated, and so provides the tools to do whatever you want. The onus is on you to make sure you're doing the right thing, if that's something you care about.
 
 As well as the standard mocking supported by the `Moxy.mock(...)` family of methods, Moxy also supports an altogether different style of mocking, in the form of _Class mocks_. 
 
