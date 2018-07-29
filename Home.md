@@ -56,7 +56,8 @@ The Javadoc for the latest release can be found [here](https://roscopeco.github.
 In using other frameworks, I found myself constantly looking for something
 extra, or for a different API, or chasing down weird errors that would pop
 up sometimes hundreds of lines later, in completely different tests 
-(admittedly usually because I was using the framework incorrectly). 
+(admittedly usually because I was using the framework incorrectly, although why
+was often non-obvious, and differed from other, similar use-cases). 
 
 I wanted to understand mocking from the inside out, to get to grips with
 how and why the existing frameworks worked the way they do, and had the
@@ -66,6 +67,10 @@ the issues, and also I'd end up with something that had an API that
 I personally wanted to use - win/win!
 
 That simple framework grew a bit, and became Moxy. Do we need another 
-framework? I don't know. There's a lot of good code already in the wild. 
-But because this scratched my itch, there's a chance it might scratch 
-yours too, so I decided to release it under the [MIT license](https://github.com/roscopeco/moxy/blob/master/LICENSE).
+framework? I don't know. There's a lot of good code already in the wild.
+What Moxy does differently is that it _always_ tries to work the same way,
+regardless of how your mock was created, or what you've done with it before.
+The API for stubbing and verification aims for consistency, and will always fail
+fast, and predictably, and wherever possible with a very descriptive error
+message that will tell you exactly what went wrong, and suggest what you
+might to to fix it.
