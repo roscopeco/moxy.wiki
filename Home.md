@@ -3,12 +3,12 @@ Moxy is a fairly lightweight mock/spy framework for use in testing Java code. If
 ```java
 @Test
 public void testSomethingDependingOnEnormousService() {
-  EnormousService service = mock(EnormousService.class);
-  ServiceUser serviceUser = new ServiceUser(mock);
+  EnormousService mockService = mock(EnormousService.class);
+  ServiceUser serviceUser = new ServiceUser(mockService);
 
   serviceUser.doStuffWithService();
 
-  assertMock(() -> mock.calledByServiceUser(any(), eq("doStuff")))
+  assertMock(() -> mockService.calledByServiceUser(any(), eq("doStuff")))
     .wasCalledOnce();
 }
 ```
