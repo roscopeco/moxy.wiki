@@ -12,6 +12,8 @@ Class mocking has the following key benefits when compared to 'standard' (what M
 
 When using class mocks, the only difference is in how the mocks are created - the API for [[stubbing|Stubbing]] and [[verifying|Verifying]] remains the same (though there are a couple of limitations, which we'll come to later).
 
+> **Note** There's one fairly serious caveat to class mocking, which you should know up-front: Out of the box, you can't class-mock _any_ of the Java runtime, including (but not limited to) `java.util`, `java.lang`, etc. This is due to class-loading issues, and isn't really a limitation of Moxy. In fact, if you need to class-mock those classes, you'll just need to ensure Moxy gets added to the boot classpath of the JVM. How this is done varies by JVM vendor and version, but if you check out the vendor documentation you should be able to make it work. 
+
 ## Mocking a class
 
 To start working with class mocks, you need to call the `Moxy.mockClasses(...)` method, for example:
