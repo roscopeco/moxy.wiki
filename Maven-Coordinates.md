@@ -9,12 +9,20 @@ Add this to your POM:
     <dependency>
         <groupId>com.roscopeco.moxy</groupId>
         <artifactId>moxy-core</artifactId>
-        <version>0.90.0</version>
+        <version>0.92</version>
     </dependency>
 </dependencies>
 ```
 
-To find the latest version or to use with other build systems (e.g. Gradle, Ivy, etc) see [this page](https://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.roscopeco%22%20AND%20a%3A%22moxy%22)
+Or for Gradle:
+
+```
+dependencies {
+    testCompile 'com.roscopeco.moxy:moxy-core:0.92'
+}
+```
+
+To find the latest version or to use with other build systems see [this page](https://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.roscopeco%22%20AND%20a%3A%22moxy%22)
 to find the appropriate voodoo to add to your build script. 
 
 ## Snapshots
