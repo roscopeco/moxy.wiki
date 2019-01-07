@@ -9,7 +9,7 @@ Add this to your POM:
     <dependency>
         <groupId>com.roscopeco.moxy</groupId>
         <artifactId>moxy-core</artifactId>
-        <version>0.92</version>
+        <version>0.92.1</version>
     </dependency>
 </dependencies>
 ```
@@ -18,7 +18,7 @@ Or for Gradle:
 
 ```
 dependencies {
-    testCompile 'com.roscopeco.moxy:moxy-core:0.92'
+    testCompile 'com.roscopeco.moxy:moxy-core:0.92.1'
 }
 ```
 
