@@ -1,4 +1,4 @@
-In addition to stubbing your mocks or setting them up as spies, you can also have them execute arbitrary actions using the [thenDo()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/api/MoxyStubber.html#thenDo-java.util.function.Consumer-) method which accepts a lambda (or anonymous class if they're more your thing), like so:
+In addition to stubbing your mocks or setting them up as spies, you can also have them execute arbitrary actions using the [thenDo()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/api/MoxyStubber.html#thenDo(java.util.function.Consumer)) method which accepts a lambda (or anonymous class if they're more your thing), like so:
 
 ```java
 Moxy.when(() -> mock.something("arg"))
@@ -14,4 +14,4 @@ Moxy.when(() -> mock.something("arg"))
     .thenCallRealMethod();
 ```
 
-There's one case where you'll want to be a bit careful when using actions, specifically when using them with matchers. For more details, check out the [JavaDoc](https://roscopeco.github.io/moxy/com/roscopeco/moxy/api/MoxyStubber.html#thenDo-java.util.function.Consumer-).
+There's one case where you'll want to be a bit careful when using actions, specifically when using them with matchers. For more details, check out the [JavaDoc](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/api/MoxyStubber.html#thenDo(java.util.function.Consumer)).
