@@ -49,7 +49,7 @@ dependencies {
 
 The documentation has been migrated from the (far too long) README into this wiki - use the table of contents on the right to navigate.
 
-The Javadoc for the latest release can be found [here](https://roscopeco.github.io/moxy/overview-summary.html)
+The Javadoc for the latest release can be found [here](https://roscopeco.github.io/moxy)
 
 ## _Another_ mock framework??
 
