@@ -18,13 +18,13 @@ AmazingButSlowDatabaseService mock = mock(AmazingButSlowDatabaseService.class);
 
 It's important to note that Moxy mocks are complete mocks - not only do they mock out all method behaviour, they also do not call any superclass constructor. 
 
-This is generally a good thing, however there are caveats if you're planning to utilise [thenCallRealMethod()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/api/MoxyStubber.html#thenCallRealMethod--) or convert your mocks into spies, see the next paragraph, as well as [the section on spies](https://github.com/roscopeco/moxy/wiki/Creating-spies).
+This is generally a good thing, however there are caveats if you're planning to utilise [thenCallRealMethod()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/api/MoxyStubber.html#thenCallRealMethod()) or convert your mocks into spies, see the next paragraph, as well as [the section on spies](https://github.com/roscopeco/moxy/wiki/Creating-spies).
 
 ## `constructMock`
-For those times when you want to call a constructor on your mock, Moxy provides the [constructMock()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#constructMock-java.lang.Class-java.lang.Object...-) family of methods, which will select a best-fit constructor based on the arguments you supply:
+For those times when you want to call a constructor on your mock, Moxy provides the [constructMock()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#constructSpy(java.lang.Class,java.lang.Object...)) family of methods, which will select a best-fit constructor based on the arguments you supply:
 
 ```java
 NeedsConstruction mock = constructMock(AmazingButSlowDatabaseService.class, "something", 2);
 ```
 
-[constructMock()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#constructMock-java.lang.Class-java.lang.Object...-) (and the associated [constructSpy()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#constructSpy-java.lang.Class-java.lang.Object...-) family) all support primitive arguments using standard Java auto boxing/unboxing.
+[constructMock()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#constructSpy(java.lang.Class,java.lang.Object...)) (and the associated [constructSpy()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#constructSpy(java.lang.Class,java.lang.Object...)) family) all support primitive arguments using standard Java auto boxing/unboxing.
