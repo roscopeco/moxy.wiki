@@ -1,6 +1,6 @@
 ### Note
 > This section has largely been superseded by the [constructMock()](https://github.com/roscopeco/moxy/wiki/Creating-mocks#constructMock) family of methods
-and the functionality provided by [thenCallRealMethod()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/api/MoxyStubber.html#thenCallRealMethod--).
+and the functionality provided by [thenCallRealMethod()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/api/MoxyStubber.html#thenCallRealMethod()).
 It may however remain useful in some more advanced scenarios, and so has been retained
 in the documentation. 
 
@@ -12,7 +12,7 @@ Partial mocking is inherently trickier than straight-up complete mocking, mostly
 by default, **Moxy doesn't call constructors**. This means that, if the methods you don't
 mock require any state that is set in a constructor, they're likely to fail miserably.
 
-For this reason, the usual static [Moxy.mock(...)](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#mock-java.lang.Class-) API doesn't support partial mocking -
+For this reason, the usual static [Moxy.mock(...)](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#mock(java.lang.Class)) API doesn't support partial mocking -
 you'll have to get a little deeper into the API and call a constructor yourself.
 This is a deliberate design decision, to ensure that mocks remain type-safe and 
 don't suddenly break if you decide later that you need to initialise something in
@@ -36,7 +36,7 @@ public MyClass(String arg1, int arg2) { ... }
 You simply need to generate the class, and then instantiate it with reflection.
 The only thing to note is that the mock class will have an extra constructor 
 argument, prepended to the normal constructor arguments, into which you'll 
-pass the [MoxyEngine](https://roscopeco.github.io/moxy/com/roscopeco/moxy/api/MoxyEngine.html) that created the class. So the generated constructor
+pass the [MoxyEngine](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/api/MoxyEngine.html) that created the class. So the generated constructor
 will look like:
 
 ```java
@@ -64,7 +64,7 @@ use those instead of generating the class manually.
 
 Those few extra lines might seem like a bit of a pain, but think of the extra work as a reminder that partial mocking is a little bit dangerous.
 
-Alternatively, if you're looking to create a spy that needs a constructor call, you'd generally mock _all_ the methods, and then pass the resulting mock to the [Moxy.spy(Object)](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#spy-T-) method. There is a convenient constant you can use to achieve that. The following example demonstrates a typical snippet used to generate a spy where a constructor call is needed:
+Alternatively, if you're looking to create a spy that needs a constructor call, you'd generally mock _all_ the methods, and then pass the resulting mock to the [Moxy.spy(Object)](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#spy(T)) method. There is a convenient constant you can use to achieve that. The following example demonstrates a typical snippet used to generate a spy where a constructor call is needed:
 
 ```java
 Class<? extends MyClass> mockClass = 
@@ -78,4 +78,4 @@ MyClass spy = Moxy.spy(mock);
 ```
 
 **Side Note**
-> This too has been superseded, and you can now use the [constructSpy()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#constructSpy-java.lang.Class-java.lang.Object...-) family of methods to achieve the same result, in 99% of cases, in one line of code.
+> This too has been superseded, and you can now use the [constructSpy()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#constructSpy(java.lang.Class,java.lang.Object...)) family of methods to achieve the same result, in 99% of cases, in one line of code.
