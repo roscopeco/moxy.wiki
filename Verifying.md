@@ -7,7 +7,7 @@ the service? The short (and in fact only) answer is, you _verify_, like so:
 assertMock(() -> mock.connectDatabase("mydatabase")).wasCalledOnce();
 ```
 
-I'm sure you get the gist - this uses the [assertMock()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#assertMock-com.roscopeco.moxy.api.InvocationRunnable-) method to assert that the given method was called,
+I'm sure you get the gist - this uses the [assertMock()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#assertMock(com.roscopeco.moxy.api.InvocationRunnable)) method to assert that the given method was called,
 with the given arguments, once. There are a variety of other assertions 
 you can make. Here are just a few:
 
@@ -26,7 +26,7 @@ assertMock(() -> /* mock method call... */)
 ```
 
 For a full list of the available asserts, take a look at the
-[MoxyVerifier](https://roscopeco.github.io/moxy/com/roscopeco/moxy/api/MoxyVerifier.html) class.
+[MoxyVerifier](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/api/MoxyVerifier.htmll) class.
  
 ## Multiple Verification
 
@@ -52,7 +52,7 @@ For a full list of the available multi-asserts, take a look at the
 
 ## Call-order Verification
 
-Using the multiple-assert feature with [assertMocks()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#assertMocks-com.roscopeco.moxy.api.InvocationRunnable-) (see above), you can also verify that your mock methods were called in the order you specified in the assert lambda. For example:
+Using the multiple-assert feature with [assertMocks()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#assertMocks(com.roscopeco.moxy.api.InvocationRunnable))) (see above), you can also verify that your mock methods were called in the order you specified in the assert lambda. For example:
 
 ```java
 mock.hasTwoArgs("Bill", 2);
@@ -68,7 +68,7 @@ assertMocks(() -> {
   .inThatOrder();
 ```
 
-As you can see, by default Moxy doesn't care if there are extra invocations between the mocks you're checking order for. If you want to make sure the methods were called strictly in order, with no additional mock invocations between them, you can use the [exclusivelyInThatOrder()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/api/MoxyMultiVerifier.html#exclusivelyInThatOrder--) method instead:
+As you can see, by default Moxy doesn't care if there are extra invocations between the mocks you're checking order for. If you want to make sure the methods were called strictly in order, with no additional mock invocations between them, you can use the [exclusivelyInThatOrder()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/api/MoxyMultiVerifier.html#exclusivelyInThatOrder()) method instead:
 
 ```java
 mock.hasTwoArgs("Joe", 5);
@@ -88,4 +88,4 @@ This test would fail, because although the methods were invoked in the given ord
 
 Obviously any non-mock methods invoked between the mocks wouldn't be picked up by this, but it can be a useful way to ensure behaviour and check that a mock method you don't expect to be called is slipping in unnoticed. 
 
-As with the other multi-asserts described above, you can use [argument matchers](https://github.com/roscopeco/moxy/wiki/Argument-matchers), and verify ordering for multiple mock instances within a given [assertMocks()](https://roscopeco.github.io/moxy/com/roscopeco/moxy/Moxy.html#assertMocks-com.roscopeco.moxy.api.InvocationRunnable-) call.
+As with the other multi-asserts described above, you can use [argument matchers](https://github.com/roscopeco/moxy/wiki/Argument-matchers), and verify ordering for multiple mock instances within a given [assertMocks()](https://roscopeco.github.io/moxy/com.roscopeco.moxy.core/com/roscopeco/moxy/Moxy.html#assertMocks(com.roscopeco.moxy.api.InvocationRunnable)) call.
