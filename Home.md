@@ -73,4 +73,4 @@ regardless of how your mock was created, or what you've done with it before.
 The API for stubbing and verification aims for consistency, and will always fail
 fast, and predictably, and wherever possible with a very descriptive error
 message that will tell you exactly what went wrong, and suggest what you
-might to to fix it.
+might do to fix it.
